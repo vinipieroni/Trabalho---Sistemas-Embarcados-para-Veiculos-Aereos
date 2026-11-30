@@ -1,6 +1,9 @@
 # Trabalho - Sistemas Embarcados para Veículos Aéreos
 
-Grupo: _(colocar os nomes e números USP)_
+Grupo: 
+Leonardo Miguel do Nascimento Greghi 12550111
+Rafael Japaulo Moreira 13678564
+Vinicius Saldani Pieroni 11803089
 
 Este repositório é um fork do [repositório base da disciplina](https://github.com/arthurUsp/Trabalho---Sistemas-Embarcados-para-Veiculos-Aereos). O código base é o controlador de voo **YMFC-AL** (Joop Brokking) para um quadricóptero com Arduino Uno (ATmega328P), giroscópio/acelerômetro MPU-6050 e receptor RC PWM.
 
@@ -118,7 +121,9 @@ Para compilar:
 Resultado da compilação:
 
 ```
-(colar aqui a saída da IDE, ex.: "O sketch usa XXXX bytes (XX%) de espaço de armazenamento...")
+Arduino IDE 2.3.10, placa Arduino Uno:
+Sketch uses 13028 bytes (40%) of program storage space. Maximum is 32256 bytes.
+Global variables use 525 bytes (25%) of dynamic memory, leaving 1523 bytes for local variables. Maximum is 2048 bytes.
 ```
 
 Ordem de uso no drone (sempre **sem hélices** nos testes de bancada):
